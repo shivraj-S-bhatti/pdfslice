@@ -1,0 +1,132 @@
+# PDFSlice Configuration for Academic Reading Pack
+# This configuration extracts specific sections from machine learning textbooks
+
+books:
+  PML1:
+    pdf: ./data/book1.pdf
+    sections:
+      # --- Foundations (Logistic + Linear Regression) ---
+      - {pattern: "^10\\.1\\b", include_children: false, note: "Logistic Regression – 10.1"}
+      - {pattern: "^10\\.2\\b", include_children: false, note: "Binary logistic regression"}
+      - {pattern: "^10\\.2\\.2\\b", include_children: false}
+      - {pattern: "^10\\.2\\.3\\b", include_children: false}
+      - {pattern: "^10\\.2\\.3\\.1\\b", include_children: false}
+      - {pattern: "^10\\.2\\.3\\.2\\b", include_children: false}
+      - {pattern: "^10\\.2\\.4\\b", include_children: false}
+      - {pattern: "^10\\.3\\b", include_children: false}
+      - {pattern: "^10\\.3\\.1\\b", include_children: false}
+      - {pattern: "^10\\.3\\.2\\b", include_children: false}
+      - {pattern: "^10\\.3\\.2\\.1\\b", include_children: false}
+
+      - {pattern: "^11\\.1\\b", include_children: false}
+      - {pattern: "^11\\.2\\b", include_children: false}
+      - {pattern: "^11\\.2\\.1\\b", include_children: false}
+      - {pattern: "^11\\.2\\.2\\b", include_children: false}
+      - {pattern: "^11\\.2\\.2\\.1\\b", include_children: false}
+      - {pattern: "^11\\.2\\.2\\.2\\b", include_children: false, optional: true}
+      - {pattern: "^11\\.4\\b", include_children: false}
+      - {pattern: "^11\\.4\\.1\\b", include_children: false}
+      - {pattern: "^11\\.4\\.2\\b", include_children: false}
+
+      # --- Bayes (from Ch11 + Ch5) ---
+      - {pattern: "^11\\.7\\b", include_children: false}
+      - {pattern: "^11\\.7\\.1\\b", include_children: false}
+      - {pattern: "^11\\.7\\.2\\b", include_children: false}
+      - {pattern: "^11\\.7\\.3\\b", include_children: false}
+      - {pattern: "^11\\.7\\.4\\b", include_children: false}
+      - {pattern: "^11\\.7\\.5\\b", include_children: false}
+
+      - {pattern: "^5\\.1\\b", include_children: false}
+      - {pattern: "^5\\.1\\.1\\b", include_children: false}
+      - {pattern: "^5\\.1\\.2\\b", include_children: false}
+      - {pattern: "^5\\.1\\.2\\.1\\b", include_children: false}
+      - {pattern: "^5\\.1\\.2\\.2\\b", include_children: false}
+      - {pattern: "^5\\.1\\.2\\.3\\b", include_children: false}
+      - {pattern: "^5\\.1\\.5\\b", include_children: false}
+      - {pattern: "^5\\.1\\.5\\.1\\b", include_children: false}
+      - {pattern: "^5\\.1\\.5\\.2\\b", include_children: false}
+      - {pattern: "^5\\.1\\.5\\.3\\b", include_children: false}
+
+      - {pattern: "^5\\.2\\b", include_children: false}
+      - {pattern: "^5\\.2\\.1\\b", include_children: false}
+      - {pattern: "^5\\.2\\.1\\.1\\b", include_children: false}
+      - {pattern: "^5\\.2\\.2\\b", include_children: false}
+      - {pattern: "^5\\.2\\.2\\.1\\b", include_children: false}
+      - {pattern: "^5\\.2\\.3\\b", include_children: false}
+      - {pattern: "^5\\.5\\.5\\b", include_children: false}
+
+      # --- Autodiff ---
+      - {pattern: "^13\\.3\\b", include_children: true, note: "Backpropagation (all)"}
+
+      # --- Cross-Validation & Theory (from Ch5) ---
+      - {pattern: "^5\\.2\\.4\\b", include_children: false}
+      - {pattern: "^5\\.4\\.3\\b", include_children: false}
+      - {pattern: "^5\\.4\\.4\\b", include_children: false}
+      - {pattern: "^5\\.4\\.4\\.1\\b", include_children: false}
+      - {pattern: "^5\\.4\\.4\\.2\\b", include_children: false}
+
+      # --- Stochastic optimization (Ch8) ---
+      - {pattern: "^8\\.1\\b",  include_children: false}
+      - {pattern: "^8\\.1\\.1\\b", include_children: false}
+      - {pattern: "^8\\.1\\.1\\.1\\b", include_children: false}
+      - {pattern: "^8\\.1\\.2\\b", include_children: false}
+      - {pattern: "^8\\.1\\.3\\b", include_children: true,  note: "all"}
+      - {pattern: "^8\\.1\\.4\\b", include_children: true,  note: "all"}
+      - {pattern: "^8\\.4\\b",  include_children: false}
+
+      # --- MLPs / CNNs / ResNets (Ch13, Ch14) ---
+      - {pattern: "^13\\.4\\b", include_children: true,  note: "Training neural networks (all)"}
+      - {pattern: "^13\\.5\\b", include_children: false}
+      - {pattern: "^13\\.5\\.1\\b", include_children: false}
+      - {pattern: "^13\\.5\\.2\\b", include_children: false}
+      - {pattern: "^13\\.5\\.3\\b", include_children: false}
+      - {pattern: "^13\\.5\\.4\\b", include_children: false}
+      - {pattern: "^13\\.5\\.5\\b", include_children: false}
+
+      - {pattern: "^14\\.1\\b", include_children: false}
+      - {pattern: "^14\\.2\\b", include_children: true,  note: "Common layers (all)"}
+      - {pattern: "^14\\.3\\b", include_children: false}
+      - {pattern: "^14\\.3\\.4\\b", include_children: false}
+
+  PML2:
+    pdf: ./data/book2.pdf
+    sections:
+      # --- Bayes / Stats ---
+      - {pattern: "^3\\.2\\b", include_children: false}
+      - {pattern: "^3\\.2\\.1\\b", include_children: true,  note: "Tossing coins (all)"}
+
+      # --- Cross-Validation & Theory (more stats) ---
+      - {pattern: "^3\\.3\\b", include_children: false}
+      - {pattern: "^3\\.3\\.3\\b", include_children: false}
+      - {pattern: "^3\\.3\\.4\\b", include_children: false}
+      - {pattern: "^3\\.3\\.4\\.1\\b", include_children: false}
+      - {pattern: "^3\\.4\\b", include_children: true,  note: "Conjugate priors (skim, all)", tag: "skim"}
+      - {pattern: "^3\\.6\\b", include_children: true,  note: "Hierarchical priors (all)"}
+
+      # --- Variational Inference (Ch10) ---
+      - {pattern: "^10\\.1\\b", include_children: false}
+      - {pattern: "^10\\.1\\.1\\b", include_children: false}
+      - {pattern: "^10\\.1\\.1\\.1\\b", include_children: false}
+      - {pattern: "^10\\.1\\.1\\.2\\b", include_children: false}
+      - {pattern: "^10\\.1\\.4\\b", include_children: false}
+      - {pattern: "^10\\.1\\.5\\b", include_children: false}
+      - {pattern: "^10\\.2\\b", include_children: true,  note: "Gradient-based VI (all)"}
+
+      # --- Diffusion models (Ch2.5) ---
+      - {pattern: "^2\\.5\\.1\\b", include_children: false}
+      - {pattern: "^2\\.5\\.2\\b", include_children: false}
+      - {pattern: "^2\\.5\\.3\\b", include_children: true,  note: "all"}
+
+      # --- Normalizing Flows (Ch23) ---
+      - {pattern: "^23\\.1\\b", include_children: true,  note: "Introduction (all)"}
+      - {pattern: "^23\\.2\\b", include_children: false}
+      - {pattern: "^23\\.2\\.1\\b", include_children: false}
+      - {pattern: "^23\\.2\\.2\\b", include_children: true,  note: "Elementwise flows (all)"}
+      - {pattern: "^23\\.2\\.3\\b", include_children: false}
+      - {pattern: "^23\\.2\\.4\\b", include_children: false}
+      - {pattern: "^23\\.2\\.4\\.1\\b", include_children: false}
+      - {pattern: "^23\\.2\\.4\\.2\\b", include_children: false}
+      - {pattern: "^23\\.2\\.4\\.3\\b", include_children: false}
+      - {pattern: "^23\\.2\\.5\\b", include_children: false}
+      - {pattern: "^23\\.2\\.6\\b", include_children: false}
+      - {pattern: "^23\\.3\\b", include_children: true,  note: "Applications (skim, all)", tag: "skim"}

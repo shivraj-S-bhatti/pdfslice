@@ -1,0 +1,57 @@
+# Sample PDFSlice Configuration
+# This example shows how to extract specific sections from multiple PDFs
+
+books:
+  Machine_Learning_Textbook:
+    pdf: ./data/ml_textbook.pdf
+    sections:
+      # Extract specific sections from Chapter 10 (Logistic Regression)
+      - pattern: "^10\\.2\\b"
+        include_children: false
+        note: "Binary logistic regression - core concepts"
+        tag: "core"
+      
+      - pattern: "^10\\.2\\.1\\b"
+        include_children: false
+        note: "Linear classifiers"
+        tag: "core"
+      
+      - pattern: "^10\\.2\\.3\\b"
+        include_children: false
+        note: "Maximum likelihood estimation"
+        tag: "core"
+      
+      # Extract entire Chapter 13 (Neural Networks)
+      - pattern: "^13\\.3\\b"
+        include_children: true
+        note: "Backpropagation - complete chapter"
+        tag: "core"
+      
+      # Optional advanced topics
+      - pattern: "^15\\.4\\b"
+        include_children: true
+        optional: true
+        tag: "advanced"
+        note: "Advanced neural architectures (optional)"
+
+  Statistics_Reference:
+    pdf: ./data/stats_reference.pdf
+    sections:
+      # Bayesian inference section
+      - pattern: "^3\\.2\\.1\\b"
+        include_children: true
+        note: "Bayesian inference fundamentals"
+        tag: "core"
+      
+      # Cross-validation methods
+      - pattern: "^5\\.4\\.4\\b"
+        include_children: false
+        note: "Cross-validation techniques"
+        tag: "core"
+      
+      # Optional advanced topics
+      - pattern: "^3\\.4\\b"
+        include_children: true
+        optional: true
+        tag: "advanced"
+        note: "Conjugate priors (skim reading)"
